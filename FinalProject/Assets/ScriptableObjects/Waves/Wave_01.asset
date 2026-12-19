@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adc7843951e7ec248b2d3980e38ec813, type: 3}
+  m_Name: Wave_01
+  m_EditorClassIdentifier: Assembly-CSharp::WaveDefinition
+  _waveName: Wave_01
+  _preparationTime: 10
+  _spawnGroups:
+  - _troopDefinition: {fileID: 11400000, guid: bfdfbe71dc46fb644ae3291c031952d7, type: 2}
+    _quantity: 3
+    _spawnInterval: 2
+    _delayBeforeGroup: 0
+    _spawnPattern: 0
+    _fixedLane: 0

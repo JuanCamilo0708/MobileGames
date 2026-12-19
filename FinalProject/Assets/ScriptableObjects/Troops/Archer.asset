@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300178ab13e5fe14ebe5571d85798731, type: 3}
+  m_Name: Archer
+  m_EditorClassIdentifier: Assembly-CSharp::TroopDefinition
+  _name: Archer
+  _icon: {fileID: 3625043607559282579, guid: 045b15ec09bba42448d89db77fa6f20a, type: 3}
+  _maxHealth: 60
+  _attackDamage: 20
+  _attackRange: 2.5
+  _attackCooldown: 1.5
+  _moveSpeed: 1.5
+  _cost: 30
+  _prefab: {fileID: 254331732000977110, guid: 8fc808fa888dd5b4fa670e257643b7b8, type: 3}
